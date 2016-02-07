@@ -19,7 +19,7 @@ in bash:
     ln -sf python3.5 python3
     ln -sf python3.5m pytnon3m
     cd
-    wget https://bootstrap.pypa.io/get-pip.py
+    wget <https://bootstrap.pypa.io/get-pip.py>
     python3.5 get-pip.py
     
 * checkout BASE project
