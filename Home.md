@@ -42,24 +42,5 @@ bash (as root)
 
     mkdir /var/log/base
     chown -R user.user /var/log/base
-### Create mockup project
-
-
-bash
-
-
-
-    cp -r base_extra/mockupecho ../
-    cd base_config
-    cp settings.py.sample settings.py
-edit *settings.py* and add mockupecho absoluth path to **"APPS"**
-
-
-    cd ../../mockupecho
-edit *\_\_init\_\_.py*, add relativ path of your module to the **"IMPORTS"**
-
-
-    cd ../BASE
-    ./basemanager.py
-
+### [Create mockup project](https://github.com/digital-cube/BASE/wiki/Create-mockup-project)
 ### [Create db](https://github.com/digital-cube/BASE/wiki/Create-database-in-Your-project)
