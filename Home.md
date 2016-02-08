@@ -33,7 +33,7 @@ in bash
     cd projects
     git clone https://github.com/digital-cube/BASE.git
     cd BASE
-    pyp3.5 install -r requirements
+    pyp3.5 install -r requirements.txt # pip3.5 or pip3 or just pip
 * make log dir:
 
 
