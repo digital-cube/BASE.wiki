@@ -42,5 +42,6 @@ bash (as root)
 
     mkdir /var/log/base
     chown -R user.user /var/log/base
-### [Create mockup project](https://github.com/digital-cube/BASE/wiki/Create-mockup-project)
-### [Create db](https://github.com/digital-cube/BASE/wiki/Create-database-in-Your-project)
+* [Create mockup project](https://github.com/digital-cube/BASE/wiki/Create-mockup-project)
+* [Create db](https://github.com/digital-cube/BASE/wiki/Create-database-in-Your-project)
+* [Run tests](http://google.com)
