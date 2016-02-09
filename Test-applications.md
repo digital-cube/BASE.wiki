@@ -1,6 +1,6 @@
 ### Test application
 
-* create test db:
+* create tests in application:
 
 bash
 
@@ -19,6 +19,8 @@ test moudule example (has to have "tests_included" list of test functions):
             test(svc_port, echo.location, 'GET', None, {}, 200, {})
 
     # test(svc_port, location, http_method, authorization_token, data_map, http_status_expected, expected_data_map, expected_results_types[option], warning_level[option])
+
+* create test db:
 
 bash
 
