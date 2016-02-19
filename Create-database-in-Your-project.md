@@ -16,12 +16,18 @@ mysql
 
     create database testdb;
 
-* set isolation leve
+* set isolation level
 
 mysql
 
     SET GLOBAL tx_isolation='READ-COMMITTED';
     SET SESSION tx_isolation='READ-COMMITTED';
+
+* set isolation level in my.cnf:
+
+my.cnf
+
+    transaction-isolation = READ-COMMITTED
 
 _related links:_<br/>
 <http://dev.mysql.com/doc/refman/5.7/en/create-database.html>
