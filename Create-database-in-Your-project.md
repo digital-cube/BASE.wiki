@@ -16,6 +16,13 @@ mysql
 
     create database testdb;
 
+* set isolation leve
+
+mysql
+
+    SET GLOBAL tx_isolation='READ-COMMITTED';
+    SET SESSION tx_isolation='READ-COMMITTED';
+
 _related links:_<br/>
 <http://dev.mysql.com/doc/refman/5.7/en/create-database.html>
 
