@@ -11,7 +11,7 @@
 in bash:
 
 
-    sudo add-apt-repository ppa:fkrull/deadsnakes`
+    sudo add-apt-repository ppa:fkrull/deadsnakes
     sudo apt-get update
     sudo apt-get install python3.5
     apt-get install build-essential python3.5-dev mysql-server libmysqlclient-dev git libffi-dev
