@@ -53,8 +53,8 @@ _related links:_<br/>
 
 bash
 
-    mysql -utestuser -p testpwd db_name < sql_file.sql
-    mysql -utestuser -p testpwd db_name < ../BASE/sql/update_db.sql
+    mysql -utestuser -ptestpwd db_name < sql_file.sql
+    mysql -utestuser -ptestpwd db_name < ../BASE/sql/update_db.sql
 
 * edit \_\_init\_\_.py, add db config module on **DB_CONF** variable, db config has to be named tuple:
 
