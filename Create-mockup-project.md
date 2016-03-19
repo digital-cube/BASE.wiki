@@ -5,6 +5,7 @@ bash
 
 
 
+    cd BASE/
     cp -r base_extra/mockupecho ../
     cd base_config
     cp settings.py.sample settings.py
