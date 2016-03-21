@@ -30,6 +30,8 @@ my.cnf
     [mysqld]
     transaction-isolation = READ-COMMITTED
 
+* restart mysql
+
 _related links:_<br/>
 <http://dev.mysql.com/doc/refman/5.7/en/create-database.html>
 
