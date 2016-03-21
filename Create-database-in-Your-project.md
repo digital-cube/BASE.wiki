@@ -27,6 +27,7 @@ mysql
 
 my.cnf
 
+    [mysqld]
     transaction-isolation = READ-COMMITTED
 
 _related links:_<br/>
