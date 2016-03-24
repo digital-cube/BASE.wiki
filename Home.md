@@ -15,10 +15,10 @@ in bash:
     sudo apt-get update
     sudo apt-get install python3.5
     sudo apt-get install build-essential python3.5-dev mysql-server libmysqlclient-dev git libffi-dev
-    sudo cd /usr/bin/
+    cd /usr/bin/
     sudo ln -sf python3.5 python3
     sudo ln -sf python3.5m pytnon3m
-    sudo cd
+    cd
     wget https://bootstrap.pypa.io/get-pip.py
     sudo python3.5 get-pip.py
     
