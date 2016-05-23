@@ -22,6 +22,11 @@ in bash:
     wget https://bootstrap.pypa.io/get-pip.py
     sudo python3.5 get-pip.py
     
+
+
+- install redis
+- install redis for python...
+
 * checkout BASE project
 
 
