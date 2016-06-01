@@ -35,8 +35,6 @@ in bash:
     make
     cd src
     make install
-
-
     pip3 install redis
     apt-get install libmysqlclient-dev
 
