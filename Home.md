@@ -27,6 +27,7 @@ in bash:
 - install redis
 - install redis for python...
 
+
     sudo apt-get install build-essential tcl
     curl -O http://download.redis.io/redis-stable.tar.gz
     tar xzvf redis-stable.tar.gz
@@ -34,6 +35,7 @@ in bash:
     make
     cd src
     make install
+
 
     pip3 install redis
     apt-get install libmysqlclient-dev
