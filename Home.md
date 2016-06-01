@@ -27,6 +27,9 @@ in bash:
 - install redis
 - install redis for python
 
+in bash:
+
+
     sudo apt-get install build-essential tcl
     curl -O http://download.redis.io/redis-stable.tar.gz
     tar xzvf redis-stable.tar.gz
