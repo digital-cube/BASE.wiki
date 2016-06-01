@@ -27,16 +27,16 @@ in bash:
 - install redis
 - install redis for python...
 
-sudo apt-get install build-essential tcl
-curl -O http://download.redis.io/redis-stable.tar.gz
-tar xzvf redis-stable.tar.gz
-cd redis-stable
-make
-cd src
-make install
+    sudo apt-get install build-essential tcl
+    curl -O http://download.redis.io/redis-stable.tar.gz
+    tar xzvf redis-stable.tar.gz
+    cd redis-stable
+    make
+    cd src
+    make install
 
-pip3 install redis
-apt-get install libmysqlclient-dev
+    pip3 install redis
+    apt-get install libmysqlclient-dev
 
 
 ...
