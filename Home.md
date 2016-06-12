@@ -14,7 +14,7 @@ in bash:
     sudo add-apt-repository ppa:fkrull/deadsnakes
     sudo apt-get update
     sudo apt-get install python3.5
-    sudo apt-get install build-essential python3.5-dev mysql-server libmysqlclient-dev git libffi-dev
+    sudo apt-get install build-essential python3.5-dev mysql-server libmysqlclient-dev git libffi-dev python3.5-gdbm
     cd /usr/bin/
     sudo ln -sf python3.5 python3
     sudo ln -sf python3.5m pytnon3m
