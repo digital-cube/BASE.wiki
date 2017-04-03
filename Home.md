@@ -21,7 +21,11 @@ cd
 in bash:
 
 ```bash
+# if you have python>=3.5, then
+sudo apt-get install build-essential python3-dev mysql-server libmysqlclient-dev git libffi-dev python3-gdbm
+# if you have python3.5 with other versions of python (aka 3.4), then
 sudo apt-get install build-essential python3.5-dev mysql-server libmysqlclient-dev git libffi-dev python3.5-gdbm
+#
 wget https://bootstrap.pypa.io/get-pip.py
 sudo python3.5 get-pip.py
 ```
